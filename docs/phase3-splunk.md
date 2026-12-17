@@ -1,0 +1,33 @@
+
+## Boot-start for Splunk (2026-12-16)
+Goal: Splunk should start by itself after a reboot.
+Did: sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1 -user splunk, then sudo reboot
+Result: Splunkd.service "enabled" and "active (running)" after the reboot (phase3-boot-start.png)
+Why it matters: If Splunk doesnt start after restart the lab logs go nowhere. 
+Problems: Splunk was not running when I started the session (splunkd 55009 was not running), because nothing started it after the VM was shut down.
+
+
+![phase3-boot-start](../screenshots/phase3/phase3-boot-start.png)
+
+
+# Phase 3: <Installing dev license>
+
+## Installing Dev license (2026-12-16)
+**Goal:** Install dev license
+**Did:** settings, license, add license
+**Result:** Added trial developer license (<screenshot-name>.png)
+**Why it matters:** The original trial license was 60 days, I applied for the license to extend it to 6 months
+**Problems:** Tried to restart it after installing license but wouldn’t work I just had to exit and go through the steps again
+
+![phase3-license-applied](phase3-license-applied.png)
+
+
+
+# Phase 3: <name>
+
+## <Step name> (YYYY-MM-DD)
+**Goal:** <what I was trying to do>
+**Did:** <exact command or clicks>
+**Result:** <what happened> (<screenshot-name>.png)
+**Why it matters:** <one or two sentences, in my own words>
+**Problems:** <what went wrong and what fixed it, or "none"> 
