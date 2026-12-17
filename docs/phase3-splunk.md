@@ -1,3 +1,4 @@
+# Phase 3: <name>
 
 ## Boot-start for Splunk (2026-12-16)
 Goal: Splunk should start by itself after a reboot.
@@ -10,8 +11,6 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 ![phase3-boot-start](../screenshots/phase3/phase3-boot-start.png)
 
 
-# Phase 3: <Installing dev license>
-
 ## Installing Dev license (2026-12-16)
 **Goal:** Install dev license
 **Did:** settings, license, add license
@@ -19,11 +18,9 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 **Why it matters:** The original trial license was 60 days, I applied for the license to extend it to 6 months
 **Problems:** Tried to restart it after installing license but wouldn’t work I just had to exit and go through the steps again
 
-![phase3-license-applied](phase3-license-applied.png)
+![phase3-license-applied](../screenshots/phase3/phase3-license-applied.png)
 
 
-
-# Phase 3: <name>
 
 ## <Step name> (YYYY-MM-DD)
 **Goal:** <what I was trying to do>
