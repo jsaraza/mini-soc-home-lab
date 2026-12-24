@@ -28,7 +28,6 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 **Problems:** Password forgotten to access network configurations
 
 
-## Template
 ## <DC internet access and DNS forwarding> (2026-12-23)
 **Goal:** Get internet names to work through the DC
 **Did:** 
