@@ -20,7 +20,7 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 
 ![phase3-license-applied](../screenshots/phase3/phase3-license-applied.png)
 
-## <Reserve stable IP address> (2026-12-23)
+## Reserve stable IP address (2026-12-23)
 **Goal:** The goal was to reserve a stable ip address for our homelab
 **Did:** Attempted to access network login to reserve stable IP address
 **Result:** Landlord could not remember login password and I didn't want to ask them to waste time on the phone with Telus to retrieve a password. Tradeoff: Run a small risk of an unstable IP adress 
@@ -28,7 +28,7 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 **Problems:** Password forgotten to access network configurations
 
 
-## <DC internet access and DNS forwarding> (2026-12-23)
+## DC internet access and DNS forwarding (2026-12-23)
 **Goal:** Get internet names to work through the DC
 **Did:** 
 Checked the DC's gateway, forwarders and connection to 1.1.1.1. Tested
