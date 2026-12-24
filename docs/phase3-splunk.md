@@ -29,14 +29,20 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 
 
 ## Template
-## <Step name> (YYYY-MM-DD)
-**Goal:** <what I was trying to do>
-**Did:** <exact command or clicks>
-**Result:** <what happened> (<screenshot-name>.png)
+## <Step name> (2026-12-23)
+**Goal:** Get internet names to work through the DC
+**Did:** 
+On the DC:
+Get-NetRoute -DestinationPrefix 0.0.0.0/0
+Get-DnsServerForwarder
+Test-NetConnection 1.1.1.1 -Port 443
+Resolve-DnsName microsoft.com -Server 1.1.1.1
+On the CL:
+Resolve-DnsName microsoft.com -Server 192.168.10.10
+**Result:** <what happened> 
+![phase1-dc-checks-before](../screenshots/phase1/phase1-dc-checks-before.png)
 **Why it matters:** <one or two sentences, in my own words>
 **Problems:** <what went wrong and what fixed it, or "none"> 
-
-![alt text](image.png)
 
 
 
