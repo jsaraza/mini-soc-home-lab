@@ -20,8 +20,16 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 
 ![phase3-license-applied](../screenshots/phase3/phase3-license-applied.png)
 
+## <Reserve stable IP address> (2026-12-23)
+**Goal:** The goal was to reserve a stable ip address for our homelab
+**Did:** Attempted to access network login to reserve stable IP address
+**Result:** Landlord could not remember login password and I didn't want to ask them to waste time on the phone with Telus to retrieve a password. Tradeoff: Run a small risk of an unstable IP adress 
+**Why it matters:** An unstable IP address would halt any machine from connecting to or ssh-ing into the server/homelab
+**Problems:** Password forgotten to access network configurations
 
 
+
+## Template
 ## <Step name> (YYYY-MM-DD)
 **Goal:** <what I was trying to do>
 **Did:** <exact command or clicks>
