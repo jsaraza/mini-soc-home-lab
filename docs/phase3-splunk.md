@@ -28,6 +28,17 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 **Problems:** Password forgotten to access network configurations
 
 
+## Template
+## <Step name> (YYYY-MM-DD)
+**Goal:** <what I was trying to do>
+**Did:** <exact command or clicks>
+**Result:** <what happened> (<screenshot-name>.png)
+**Why it matters:** <one or two sentences, in my own words>
+**Problems:** <what went wrong and what fixed it, or "none"> 
+
+![alt text](image.png)
+
+
 
 ## Template
 ## <Step name> (YYYY-MM-DD)
