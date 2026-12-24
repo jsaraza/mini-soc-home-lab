@@ -29,9 +29,12 @@ Problems: Splunk was not running when I started the session (splunkd 55009 was n
 
 
 ## Template
-## <Step name> (2026-12-23)
+## <DC internet access and DNS forwarding> (2026-12-23)
 **Goal:** Get internet names to work through the DC
 **Did:** 
+Checked the DC's gateway, forwarders and connection to 1.1.1.1. Tested
+one hop at a time: DC to pfSense, pfSense to router, router to internet. Then ran
+Set-DnsServerForwarder -IPAddress 1.1.1.1
 On the DC:
 Get-NetRoute -DestinationPrefix 0.0.0.0/0
 Get-DnsServerForwarder
@@ -39,10 +42,12 @@ Test-NetConnection 1.1.1.1 -Port 443
 Resolve-DnsName microsoft.com -Server 1.1.1.1
 On the CL:
 Resolve-DnsName microsoft.com -Server 192.168.10.10
-**Result:** <what happened> 
+**Result:** DC reaches 1.1.1.1 on 443 and resolves microsoft.com directly and
+through itself
 ![phase1-dc-checks-before](../screenshots/phase1/phase1-dc-checks-before.png)
-**Why it matters:** <one or two sentences, in my own words>
-**Problems:** <what went wrong and what fixed it, or "none"> 
+![phase1-cl01-dns-after](../screenshots/phase1/phase1-cl01-dns-after.png)
+**Why it matters:** We need to resolve how the DC gives domain names to lab machines and client machines so it can have access to the internet
+**Problems:** The DC couldn't reach the internet at first, though its gateway was right. I forgot to turn on the VM for pfsense. 
 
 
 
