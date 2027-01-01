@@ -50,6 +50,26 @@ through itself
 
 
 
+## Fixed WAN address for pfSense (2026-12-31)
+**Goal:** Stop pfSense's WAN address from changing.
+**Did:** Changed WAN from DHCP to static: 192.168.1.126/24, gateway
+192.168.1.254, IPv6 off. Used console option 2.
+**Result:** pfSense pings 1.1.1.1 and the DC reaches 1.1.1.1 on 443
+![cr-003-wan-static](../screenshots/phase1/cr-003-wan-static.png)
+**Why it matters:** When a lab machine looks up an internet name, the request goes
+from the client to the domain controller, then to pfSense, which is the lab's
+gateway. pfSense uses NAT to send it out under its own WAN address, so to my home
+network, everything from the lab appears to come from 192.168.1.126. Internet access
+would still work if that address changed, but anything set to trust it would not. My
+desktop's firewall will only accept logs from 192.168.1.126, so a new address would
+mean the logs get dropped with no error, and Splunk would go quiet without me knowing.
+A static address prevents that.
+**Problems:** Forgot the admin password, so I reset it from the console. The web
+page refused the gateway because the automatic DHCP one already used that address.
+Setting it from the console worked. 
+![how-pfsense-reaches-the-internet](../screenshots/phase1/how-pfsense-reaches-the-internet.png)
+
+
 ## Template  
 ## <Step name> (YYYY-MM-DD)  
 **Goal:** <what I was trying to do>  
