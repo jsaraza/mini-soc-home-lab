@@ -1,4 +1,4 @@
-# CR-003 — Add pfSense gateway to the lab network
+ # CR-003 — Add pfSense gateway to the lab network
 
 | Field            | Value |
 |------------------|-------|
